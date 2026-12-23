@@ -89,7 +89,7 @@ This version of Borrow Buddy does not currently use a machine learning model or 
 
 Name: Ranjeeta
 USN: 1BY26AI431
-Section: [Enter your section]
+Section: [c]
 Course: B.Tech – Artificial Intelligence and Machine Learning
 
 13. Conclusion
